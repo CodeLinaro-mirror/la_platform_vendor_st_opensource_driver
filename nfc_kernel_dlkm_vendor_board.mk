@@ -9,6 +9,11 @@ else
   NFC_DLKM_ENABLED := true
 endif
 
+########## Disable NFC kernel module for shikra tiny_32go Target ##########
+ifneq ($(filter shikra_tiny_32go,$(TARGET_BOARD_PLATFORM)$(TARGET_BOARD_SUFFIX)),)
+  NFC_DLKM_ENABLED := false
+endif
+
 ########## Build kernel module based on local DLKM flag status ##########
 # Build NFC kernel driver
 ifeq ($(NFC_DLKM_ENABLED), true)
