@@ -26,4 +26,6 @@ define_modules("bengal", "consolidate")
 define_modules("bengal", "perf")
 
 define_modules("shikra", "consolidate")
+define_modules("shikra_tiny", "consolidate")
 define_modules("shikra", "perf")
+define_modules("shikra_tiny", "perf")
